@@ -1,0 +1,19 @@
+| Port | Service | Notes |
+|---|---|---|
+| 20, 21 | FTP | File transfer without encryption; avoid on the internet |
+| 22 | SSH | Encrypted remote login |
+| 23 | Telnet | Old remote login without encryption |
+| 25 | SMTP | Sending email between mail servers |
+| 53 | DNS | Name lookups (mostly UDP, TCP for large answers) |
+| 80 | HTTP | Websites without encryption |
+| 110 / 143 | POP3 / IMAP | Reading email |
+| 443 | HTTPS | Websites with TLS encryption |
+| 3306 | MySQL | Database: should not be open to the internet |
+| 3389 | RDP | Windows Remote Desktop |
+| 5432 | PostgreSQL | Database: should not be open to the internet |
+| 8000, 8080 | Development web servers | python -m http.server uses 8000 by default |
+
+Results
+- Open: connect_ex returned 0 because a program accepted the connection.
+- Closed: the computer answered but nothing listens on that port.
+- Filtered (no answer before the timeout): a firewall dropped the attempt. A simple connect check reports this as closed.
