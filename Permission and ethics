@@ -1,0 +1,10 @@
+Checking ports on a computer you do not own or have no permission to test can be treated as an attack.
+In India, accessing a computer system without permission is covered by the Information Technology Act, 2000
+(including sections 43 and 66); other countries have similar laws. Universities and companies usually forbid it too.
+
+You may use:
+1. Your own computer: 127.0.0.1 (localhost).
+2. scanme.nmap.org: the Nmap project allows light practice scanning of this one host. Keep it light: a few scans a day.
+
+Your README note should say, in your own words: who may use the tool, on which systems, and that permission is
+needed for anything else. Keep the port range small (the task limit is 100 ports) and keep the 1-second timeout.
