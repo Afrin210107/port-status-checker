@@ -1,0 +1,13 @@
+| # | Do this | Expected |
+|---|---|---|
+| 1 | In a second terminal: python -m http.server 8000 | "Serving HTTP on ... port 8000" |
+| 2 | Check 127.0.0.1 port 8000 | Open |
+| 3 | Stop the server (Ctrl+C), check again | Closed |
+| 4 | Check 127.0.0.1 ports 7995-8005 with the server running | 8000 Open, the others Closed |
+| 5 | Host name this-host-does-not-exist.example | A clear "cannot resolve host" message, no crash (socket.gaierror) |
+| 6 | Port 0, port 70000, port "abc" | A clear "port must be 1-65535" message |
+| 7 | Range 1-500 | Refused: more than 100 ports |
+| 8 | Range 25-20 (backwards) | Refused or swapped: your choice, explain it |
+| 9 | scanme.nmap.org port 80 (once) | Usually Open |
+
+Paste the outputs of tests 2-6 into your README.
